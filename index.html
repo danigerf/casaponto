@@ -174,18 +174,24 @@
           class="lg:col-span-7 flex flex-col sm:flex-row items-stretch justify-between font-mono text-xs"
         >
           <div
-            class="px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-preto"
+            class="px-4 sm:px-6 py-3 flex flex-col sm:flex-row sm:flex-wrap sm:items-center divide-y divide-preto/15 sm:divide-y-0 sm:gap-x-5 text-preto"
           >
-            <span
+            <span class="py-1.5 sm:py-0 leading-snug"
               ><strong>LOC:</strong> RUA C-117, 619, QD. 224 LT. 02, JARDIM
-              AMÉRICA GOIÂNIA — GO</span
+              AMÉRICA, GOIÂNIA — GO</span
             >
-            <span class="text-neutral-400">//</span>
-            <span><strong>ÁREA:</strong> 160 M² (LOTE 458,50 M²)</span>
-            <span class="text-neutral-400">//</span>
-            <span><strong>VALOR:</strong> R$ 2.100.000</span>
-            <span class="text-neutral-400">//</span>
-            <span><strong>CONTATO:</strong> 62 98156 0867</span>
+            <span class="hidden sm:inline text-neutral-400">//</span>
+            <span class="py-1.5 sm:py-0"
+              ><strong>ÁREA:</strong> 160 M² (LOTE 458,50 M²)</span
+            >
+            <span class="hidden sm:inline text-neutral-400">//</span>
+            <span class="py-1.5 sm:py-0"
+              ><strong>VALOR:</strong> R$ 2.100.000</span
+            >
+            <span class="hidden sm:inline text-neutral-400">//</span>
+            <span class="py-1.5 sm:py-0"
+              ><strong>CONTATO:</strong> 62 98156 0867</span
+            >
           </div>
 
           <a
@@ -292,6 +298,12 @@
             class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
           >
             EXTERIOR
+          </button>
+          <button
+            data-sector="PLANTA"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            PROJETO
           </button>
         </div>
 
@@ -838,6 +850,15 @@
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
           src: "img/jardim-2.jpg",
+        },
+        {
+          id: "47",
+          sector: "PLANTA",
+          title: "PROJETO",
+          desc: "Planta humanizada da casa",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/planta.png",
         },
       ];
 
