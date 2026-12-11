@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CASA PONTO — Residência à Venda</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tipografia Geométrica Pesada & Monoespaçada Técnica -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;600;800&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              concreto: "#F2F2EE",
+              concretoDark: "#E4E4DE",
+              preto: "#111111",
+              laranja: "#FF4500",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Space Grotesk", "Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            borderWidth: {
+              3: "3px",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Estética Brutalista Estrita: Cantos retos e zero sombras difusas */
+      * {
+        border-radius: 0px !important;
+        box-shadow: none !important;
+      }
+
+      body {
+        background-color: #f2f2ee;
+        color: #111111;
+        overflow-x: hidden;
+      }
+
+      /* Scrollbar minimalista */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f2f2ee;
+        border-left: 2px solid #111111;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #111111;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ff4500;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans antialiased selection:bg-laranja selection:text-white min-h-screen flex flex-col"
+  >
+    <!-- ==================== 1. CABEÇALHO COMPACTO & BARRA DE FILTROS FIXA ==================== -->
+    <header class="sticky top-0 z-30 bg-concreto border-b-3 border-preto">
+      <!-- Linha Superior: Título Monumental + Metadados Essenciais + Contato Direto -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 border-b-2 border-preto">
+        <!-- Título Principal -->
+        <div
+          class="lg:col-span-5 px-4 sm:px-6 py-4 border-b-2 lg:border-b-0 lg:border-r-3 border-preto flex items-center justify-between"
+        >
+          <h1
+            class="font-display font-black text-3xl sm:text-5xl tracking-tighter uppercase leading-none text-preto"
+          >
+            CASA PONTO<span class="text-laranja">.</span>
+          </h1>
+          <span
+            class="font-mono text-[11px] font-bold border-2 border-preto px-2 py-0.5 uppercase"
+          >
+            À VENDA
+          </span>
+        </div>
+
+        <!-- Linha Única de Dados Essenciais + Botão WhatsApp Brutalista -->
+        <div
+          class="lg:col-span-7 flex flex-col sm:flex-row items-stretch justify-between font-mono text-xs"
+        >
+          <div
+            class="px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-preto"
+          >
+            <span><strong>LOC:</strong> GOIÂNIA — GO</span>
+            <span class="text-neutral-400">//</span>
+            <span><strong>ÁREA:</strong> 640 M² (LOTE 920 M²)</span>
+            <span class="text-neutral-400">//</span>
+            <span><strong>VALOR:</strong> R$ 8.950.000</span>
+          </div>
+
+          <a
+            href="https://wa.me/5562999002026?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20CASA%20PONTO."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-preto text-concreto hover:bg-laranja hover:text-white transition-colors px-5 py-3.5 sm:py-0 border-t-2 sm:border-t-0 sm:border-l-3 border-preto font-extrabold uppercase flex items-center justify-center gap-2 shrink-0"
+          >
+            <span>CONTATO // WHATSAPP</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Barra de Filtros Setorizados -->
+      <nav
+        aria-label="Filtro de ambientes"
+        class="flex items-center justify-between overflow-x-auto bg-concretoDark"
+      >
+        <div
+          id="filter-bar"
+          class="flex items-stretch font-mono text-xs font-extrabold uppercase whitespace-nowrap"
+        >
+          <button
+            data-sector="TODOS"
+            class="filter-btn active px-4 sm:px-6 py-3 border-r-2 border-preto bg-preto text-concreto transition-colors"
+          >
+            TODOS [53]
+          </button>
+          <button
+            data-sector="FACHADA"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            FACHADA
+          </button>
+          <button
+            data-sector="SUÍTES"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            SUÍTE MASTER
+          </button>
+          <button
+            data-sector="LIVING"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            LIVING
+          </button>
+          <button
+            data-sector="COZINHA"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            COZINHA
+          </button>
+
+          <button
+            data-sector="EXTERIOR"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            EXTERIOR
+          </button>
+        </div>
+
+        <!-- Contador Discreto à Direita (Desktop) -->
+        <div
+          id="grid-counter"
+          class="hidden md:block px-6 font-mono text-[11px] font-bold text-neutral-600 uppercase whitespace-nowrap"
+        >
+          EXIBINDO 53 REGISTROS
+        </div>
+      </nav>
+    </header>
+
+    <!-- ==================== 2. GRID FOTOGRÁFICO ASSIMÉTRICO (PRANCHA DE CONTATO) ==================== -->
+    <main class="flex-1 bg-preto border-b-3 border-preto">
+      <!-- O gap-[3px] sobre fundo preto cria linhas estruturais contínuas e precisas -->
+      <div
+        id="photo-grid"
+        class="grid grid-cols-1 md:grid-cols-12 gap-[3px] bg-preto"
+      >
+        <!-- Células fotográficas renderizadas via JavaScript -->
+      </div>
+    </main>
+
+    <!-- ==================== RODAPÉ MINIMALISTA ==================== -->
+    <footer
+      class="bg-concreto px-4 sm:px-6 py-3 font-mono text-[11px] flex flex-wrap justify-between items-center gap-2 text-neutral-700"
+    >
+      <span>CASA PONTO // ARQUITETURA RESIDENCIAL EM CONCRETO APARENTE</span>
+      <span>CLIQUE EM QUALQUER FOTOGRAFIA PARA AMPLIAR [SETAS / ESC]</span>
+    </footer>
+
+    <!-- ==================== 3. LIGHTBOX EM TELA CHEIA ==================== -->
+    <div
+      id="lightbox"
+      class="fixed inset-0 z-50 hidden bg-preto/95 flex flex-col justify-between p-3 sm:p-6"
+      role="dialog"
+      aria-modal="true"
+    >
+      <!-- Barra Superior do Lightbox -->
+      <div
+        class="w-full max-w-6xl mx-auto bg-concreto border-3 border-concreto px-4 py-2.5 flex items-center justify-between font-mono text-xs"
+      >
+        <div class="flex items-center gap-3">
+          <span
+            id="lb-index"
+            class="bg-laranja text-white font-extrabold px-2 py-0.5"
+            >[01/12]</span
+          >
+          <span id="lb-sector" class="font-extrabold uppercase text-preto"
+            >FACHADA</span
+          >
+        </div>
+        <button
+          onclick="closeLightbox()"
+          class="bg-preto text-concreto hover:bg-laranja hover:text-white font-extrabold px-3 py-1 transition-colors uppercase"
+        >
+          FECHAR [ESC]
+        </button>
+      </div>
+
+      <!-- Área Central da Fotografia (Sem cortes excessivos, proporção integral) -->
+      <div
+        class="relative flex-1 w-full max-w-6xl mx-auto my-3 flex items-center justify-center overflow-hidden"
+      >
+        <img
+          id="lb-img"
+          src=""
+          alt=""
+          class="max-h-[75vh] max-w-full object-contain border-2 border-concreto/30"
+        />
+
+        <!-- Controles Laterais -->
+        <button
+          onclick="stepLightbox(-1)"
+          aria-label="Foto anterior"
+          class="absolute left-0 sm:left-2 top-1/2 -translate-y-1/2 bg-concreto text-preto border-3 border-preto hover:bg-laranja hover:text-white font-mono font-black text-base px-3.5 py-3 transition-colors"
+        >
+          ←
+        </button>
+        <button
+          onclick="stepLightbox(1)"
+          aria-label="Próxima foto"
+          class="absolute right-0 sm:right-2 top-1/2 -translate-y-1/2 bg-concreto text-preto border-3 border-preto hover:bg-laranja hover:text-white font-mono font-black text-base px-3.5 py-3 transition-colors"
+        >
+          →
+        </button>
+      </div>
+
+      <!-- Legenda Técnica Minimalista -->
+      <div
+        class="w-full max-w-6xl mx-auto bg-concreto border-3 border-concreto px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 font-mono text-xs"
+      >
+        <div>
+          <span id="lb-title" class="font-extrabold uppercase text-preto"
+            >TÍTULO DO AMBIENTE</span
+          >
+          <span class="hidden sm:inline text-neutral-400 mx-2">//</span>
+          <span id="lb-desc" class="block sm:inline text-neutral-700"
+            >Legenda técnica</span
+          >
+        </div>
+        <div class="text-[11px] font-bold text-neutral-600 uppercase shrink-0">
+          USE ← → PARA NAVEGAR
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LIMPO E MODULAR ==================== -->
+    <script>
+      /**
+       * CATÁLOGO FOTOGRÁFICO DA CASA PONTO
+       * Para usar fotos locais, substitua apenas o campo `src` (ex: './fotos/fachada-01.jpg').
+       * O campo `span` define o ritmo assimétrico de prancha de contato no grid de 12 colunas.
+       */
+      const PHOTOS = [
+        {
+          id: "01",
+          sector: "FACHADA",
+          title: "Fachada frontal da casa",
+          desc: "Concreto aparente ripado moldado in loco",
+          span: "md:col-span-8",
+          aspect: "aspect-[16/10]",
+          src: "img/externa-2.jpg",
+        },
+
+        {
+          id: "02",
+          sector: "FACHADA",
+          title: "JARDIM FRONTAL",
+          desc: "Yasmin Manga Branca",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/externa-1.jpg",
+        },
+        {
+          id: "03",
+          sector: "FACHADA",
+          title: "ENTRADA DA CASA",
+          desc: "Vista da rampa da garagem para a porta de pedestres",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/externa-3.jpg",
+        },
+
+        {
+          id: "05",
+          sector: "COZINHA",
+          title: "ILHA MONOLÍTICA EM GRANITO ESCOVADO",
+          desc: "Bancada de 4,50m integrada à sala de jantar com marcenaria em freijó.",
+          span: "md:col-span-4",
+          aspect: "aspect-[16/10]",
+          src: "img/.jpg",
+        },
+        {
+          id: "06",
+          sector: "COZINHA",
+          title: "SALA DE JANTAR & ADEGA CLIMATIZADA",
+          desc: "Esquadrias piso-teto em vidro duplo com abertura completa para o jardim.",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/.jpg",
+        },
+        {
+          id: "Q-07",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Assoalho em madeira cumaru natural e brises articulados de controle solar.",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/quarto-2.jpg",
+        },
+        {
+          id: "Q-08",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Banheira de imersão esculpida sob abertura zenital e metais preto fosco.",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/quarto-3.jpg",
+        },
+        {
+          id: "Q-09",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Ventilação cruzada, isolamento acústico e vista permanente para o paisagismo.",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/quarto-4.jpg",
+        },
+        {
+          id: "Q-08",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Banheira de imersão esculpida sob abertura zenital e metais preto fosco.",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/quarto-6.jpg",
+        },
+
+        {
+          id: "10",
+          sector: "EXTERIOR",
+          title: "PISCINA RAIA 20M & DECK EM FREIJÓ",
+          desc: "Revestimento em pedra natural Hijau com borda infinita e aquecimento solar.",
+          span: "md:col-span-4",
+          aspect: "aspect-[16/10]",
+          src: "img/.jpg",
+        },
+        {
+          id: "11",
+          sector: "EXTERIOR",
+          title: "ELEVAÇÃO POSTERIOR & BRISE-SOLEIL",
+          desc: "Painéis pivotantes em madeira maciça filtrando a incidência solar poente.",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/.jpg",
+        },
+        {
+          id: "12",
+          sector: "EXTERIOR",
+          title: "VARANDA GOURMET & FIREPIT EM CONCRETO",
+          desc: "Estar externo rebaixado integrado ao jardim tropical árido.",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/.jpg",
+        },
+      ];
+
+      let visiblePhotos = [...PHOTOS];
+      let activeIndex = 0;
+
+      // Renderiza as células da prancha de contato
+      function renderGrid(sector = "TODOS") {
+        const grid = document.getElementById("photo-grid");
+        const counter = document.getElementById("grid-counter");
+
+        visiblePhotos =
+          sector === "TODOS"
+            ? [...PHOTOS]
+            : PHOTOS.filter((photo) => photo.sector === sector);
+
+        counter.textContent = `EXIBINDO ${String(visiblePhotos.length).padStart(2, "0")} REGISTROS`;
+
+        grid.innerHTML = visiblePhotos
+          .map((photo, index) => {
+            // Quando filtrado por um único ambiente, ajusta as proporções para manter o ritmo equilibrado
+            const colSpanClass =
+              sector === "TODOS" ? photo.span : "md:col-span-6";
+            const aspectClass =
+              sector === "TODOS" ? photo.aspect : "aspect-[4/3]";
+
+            return `
+                        <figure
+                            onclick="openLightbox(${index})"
+                            class="${colSpanClass} bg-concreto flex flex-col justify-between cursor-pointer group"
+                        >
+                            <!-- Barra Superior da Célula: Índice + Rótulo do Ambiente (Sem poluir a foto) -->
+                            <figcaption class="px-3.5 py-2.5 border-b-2 border-preto flex items-center justify-between font-mono text-xs bg-concreto group-hover:bg-preto group-hover:text-concreto transition-colors">
+                                <div class="flex items-center gap-2.5 truncate">
+                                    <span class="font-extrabold text-laranja group-hover:text-laranja">[${photo.id}]</span>
+                                    <span class="font-bold uppercase truncate">${photo.title}</span>
+                                </div>
+                                <span class="ml-3 px-1.5 py-0.5 border border-current text-[10px] font-extrabold shrink-0">
+                                    ${photo.sector}
+                                </span>
+                            </figcaption>
+
+                            <!-- Moldura da Fotografia Limpa -->
+                            <div class="w-full ${aspectClass} bg-concretoDark overflow-hidden">
+                                <img
+                                    src="${photo.src}"
+                                    onerror="this.src='https://placehold.co/1200x800/E4E4DE/111111?text=CASA+PONTO+%5B${photo.id}%5D'"
+                                    alt="${photo.title} — ${photo.sector}"
+                                    loading="lazy"
+                                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                                >
+                            </div>
+                        </figure>
+                    `;
+          })
+          .join("");
+      }
+
+      // Controle dos botões de filtro
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach((b) => {
+            b.classList.remove("bg-preto", "text-concreto", "active");
+          });
+          btn.classList.add("bg-preto", "text-concreto", "active");
+          renderGrid(btn.dataset.sector);
+        });
+      });
+
+      // Controles do Lightbox
+      function openLightbox(index) {
+        activeIndex = index;
+        updateLightbox();
+        document.getElementById("lightbox").classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        document.getElementById("lightbox").classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      function stepLightbox(direction) {
+        const total = visiblePhotos.length;
+        activeIndex = (activeIndex + direction + total) % total;
+        updateLightbox();
+      }
+
+      function updateLightbox() {
+        const photo = visiblePhotos[activeIndex];
+        document.getElementById("lb-index").textContent =
+          `[${String(activeIndex + 1).padStart(2, "0")}/${String(visiblePhotos.length).padStart(2, "0")}]`;
+        document.getElementById("lb-sector").textContent = photo.sector;
+        document.getElementById("lb-img").src = photo.src;
+        document.getElementById("lb-img").alt = photo.title;
+        document.getElementById("lb-title").textContent =
+          `[${photo.id}] ${photo.title}`;
+        document.getElementById("lb-desc").textContent = photo.desc;
+      }
+
+      // Navegação por teclado (Setas e ESC) e clique fora da imagem
+      document.addEventListener("keydown", (e) => {
+        const lb = document.getElementById("lightbox");
+        if (lb.classList.contains("hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowRight") stepLightbox(1);
+        if (e.key === "ArrowLeft") stepLightbox(-1);
+      });
+
+      document.getElementById("lightbox").addEventListener("click", (e) => {
+        if (e.target.id === "lightbox") closeLightbox();
+      });
+
+      // Inicializa o grid completo
+      renderGrid("TODOS");
+    </script>
+  </body>
+</html>
