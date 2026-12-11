@@ -3,7 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CASA PONTO — Residência à Venda</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Tipografia Geométrica Pesada & Monoespaçada Técnica -->
@@ -66,6 +65,86 @@
         background: #ff4500;
       }
     </style>
+
+    <!-- SEO Básico -->
+    <title>CASA PONTO — Casa à Venda no Jardim América, Goiânia - GO</title>
+    <meta
+      name="description"
+      content="Casa à venda no Jardim América, Goiânia - GO (Rua C-117). 160 m² de área construída em lote de 458,50 m², arquitetura em concreto aparente. R$ 2.100.000. Contato: (62) 98156-0867."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://casaponto.pages.dev/" />
+
+    <!-- Open Graph / WhatsApp / Facebook / Instagram -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="CASA PONTO" />
+    <meta
+      property="og:title"
+      content="CASA PONTO — Casa à Venda no Jardim América, Goiânia - GO"
+    />
+    <meta
+      property="og:description"
+      content="160 m² construídos em lote de 458,50 m² na Rua C-117, Jardim América, Goiânia - GO. R$ 2.100.000. Agende sua visita: (62) 98156-0867."
+    />
+    <meta property="og:url" content="https://casaponto.pages.dev/" />
+    <meta
+      property="og:image"
+      content="https://casaponto.pages.dev/img/og-cover.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Fachada da CASA PONTO em concreto aparente no Jardim América, Goiânia - GO"
+    />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="CASA PONTO — Casa à Venda no Jardim América, Goiânia - GO"
+    />
+    <meta
+      name="twitter:description"
+      content="160 m² construídos em lote de 458,50 m² no Jardim América, Goiânia - GO. R$ 2.100.000. Contato: (62) 98156-0867."
+    />
+    <meta
+      name="twitter:image"
+      content="https://casaponto.pages.dev/img/og-cover.jpg"
+    />
+
+    <!-- Dados Estruturados (Schema.org / JSON-LD para Google) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SingleFamilyResidence",
+        "name": "CASA PONTO",
+        "description": "Casa à venda no Jardim América, Goiânia - GO, com 160 m² de área construída em lote de 458,50 m².",
+        "url": "https://casaponto.pages.dev/",
+        "image": "https://casaponto.pages.dev/img/og-cover.jpg",
+        "telephone": "+55-62-98156-0867",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 160,
+          "unitCode": "MTK"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua C-117, 619, Qd. 224, Lt. 02",
+          "addressLocality": "Goiânia",
+          "addressRegion": "GO",
+          "addressCountry": "BR"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "2100000",
+          "priceCurrency": "BRL",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    </script>
   </head>
   <body
     class="font-sans antialiased selection:bg-laranja selection:text-white min-h-screen flex flex-col"
@@ -98,7 +177,7 @@
             class="px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-preto"
           >
             <span
-              ><strong>LOC:</strong>RUA C-117, 619, QD. 224 LT. 02, JARDIM
+              ><strong>LOC:</strong> RUA C-117, 619, QD. 224 LT. 02, JARDIM
               AMÉRICA GOIÂNIA — GO</span
             >
             <span class="text-neutral-400">//</span>
@@ -143,6 +222,42 @@
             FACHADA
           </button>
           <button
+            data-sector="LIVING"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            LIVING
+          </button>
+          <button
+            data-sector="COZINHA"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            COZINHA
+          </button>
+          <button
+            data-sector="JANTAR"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            JANTAR
+          </button>
+          <button
+            data-sector="CIRCULACAO"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            CIRCULAÇÃO
+          </button>
+          <button
+            data-sector="BANHO-SOCIAL"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            BANHO SOCIAL
+          </button>
+          <button
+            data-sector="ESCRITORIO"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            ESCRITÓRIO
+          </button>
+          <button
             data-sector="SUÍTES"
             class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
           >
@@ -167,54 +282,16 @@
             BANHEIRO MASTER
           </button>
           <button
-            data-sector="BANHO-SOCIAL"
+            data-sector="SERVICO"
             class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
           >
-            BANHEIRO SOCIAL
+            SERVIÇO
           </button>
-          <button
-            data-sector="CIRCULACAO"
-            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
-          >
-            CIRCULAÇÃO
-          </button>
-          <button
-            data-sector="ESCRITORIO"
-            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
-          >
-            ESCRITÓRIO
-          </button>
-
-          <button
-            data-sector="COZINHA"
-            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
-          >
-            COZINHA
-          </button>
-          <button
-            data-sector="LIVING"
-            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
-          >
-            LIVING
-          </button>
-          <button
-            data-sector="JANTAR"
-            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
-          >
-            JANTAR
-          </button>
-
           <button
             data-sector="EXTERIOR"
             class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
           >
             EXTERIOR
-          </button>
-          <button
-            data-sector="SERVICO"
-            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
-          >
-            SERVIÇO
           </button>
         </div>
 
@@ -230,7 +307,6 @@
 
     <!-- ==================== 2. GRID FOTOGRÁFICO ASSIMÉTRICO (PRANCHA DE CONTATO) ==================== -->
     <main class="flex-1 bg-preto border-b-3 border-preto">
-      <!-- O gap-[3px] sobre fundo preto cria linhas estruturais contínuas e precisas -->
       <div
         id="photo-grid"
         class="grid grid-cols-1 md:grid-cols-12 gap-[3px] bg-preto"
@@ -262,7 +338,7 @@
           <span
             id="lb-index"
             class="bg-laranja text-white font-extrabold px-2 py-0.5"
-            >[01/12]</span
+            >[01/42]</span
           >
           <span id="lb-sector" class="font-extrabold uppercase text-preto"
             >FACHADA</span
@@ -276,7 +352,7 @@
         </button>
       </div>
 
-      <!-- Área Central da Fotografia (Sem cortes excessivos, proporção integral) -->
+      <!-- Área Central da Fotografia -->
       <div
         class="relative flex-1 w-full max-w-6xl mx-auto my-3 flex items-center justify-center overflow-hidden"
       >
@@ -325,12 +401,8 @@
 
     <!-- ==================== JAVASCRIPT LIMPO E MODULAR ==================== -->
     <script>
-      /**
-       * CATÁLOGO FOTOGRÁFICO DA CASA PONTO
-       * Para usar fotos locais, substitua apenas o campo `src` (ex: './fotos/fachada-01.jpg').
-       * O campo `span` define o ritmo assimétrico de prancha de contato no grid de 12 colunas.
-       */
       const PHOTOS = [
+        // 1. FACHADA
         {
           id: "01",
           sector: "FACHADA",
@@ -340,7 +412,6 @@
           aspect: "aspect-[16/10]",
           src: "img/externa-2.jpg",
         },
-
         {
           id: "02",
           sector: "FACHADA",
@@ -359,183 +430,149 @@
           aspect: "aspect-[4/5]",
           src: "img/externa-3.jpg",
         },
+
+        // 2. LIVING
         {
           id: "04",
-          sector: "SUÍTES",
-          title: "SUÍTE MASTER",
-          desc: "Ambiente espaçoso com cama king size",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/quarto-2.jpg",
+          src: "img/sala-1.jpg",
         },
-
+        {
+          id: "05",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/sala-2.jpg",
+        },
         {
           id: "06",
-          sector: "SUÍTES",
-          title: "SUÍTE MASTER",
-          desc: "Detalhe do móvel de cabeceira",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/quarto-1.jpg",
+          src: "img/sala-3.jpg",
         },
         {
           id: "07",
-          sector: "SUÍTES",
-          title: "SUÍTE MASTER",
-          desc: "Vista da suíte master para o jardim e varanda",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/quarto-6.jpg",
-        },
-        {
-          id: "08",
-          sector: "VARANDA",
-          title: "VARANDA",
-          desc: "Integração da suíte master com o jardim",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/varanda-2.jpg",
+          src: "img/sala-4.jpg",
         },
 
+        // 3. COZINHA
         {
-          id: "09",
-          sector: "VARANDA",
-          title: "VARANDA",
-          desc: "Integração da suíte master com o jardim",
+          id: "08",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/varanda-3.jpg",
+          src: "img/cozinha-1.jpg",
+        },
+        {
+          id: "09",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-2.jpg",
         },
         {
           id: "10",
-          sector: "VARANDA",
-          title: "VARANDA",
-          desc: "Integração da suíte master com o jardim",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/varanda-4.jpg",
+          src: "img/cozinha-3.jpg",
         },
         {
           id: "11",
-          sector: "VARANDA",
-          title: "VARANDA",
-          desc: "Integração da suíte master com o jardim",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/varanda-5.jpg",
+          src: "img/cozinha-4.jpg",
         },
         {
           id: "12",
-          sector: "VARANDA",
-          title: "VARANDA",
-          desc: "Integração da suíte master com o jardim",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/varanda-6.jpg",
-        },
-
-        {
-          id: "13",
-          sector: "CLOSET",
-          title: "CLOSET",
-          desc: "Closet com marcenaria planejada",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/closet-1.jpg",
-        },
-        {
-          id: "14",
-          sector: "CLOSET",
-          title: "CLOSET",
-          desc: "Closet com marcenaria planejada",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/closet-2.jpg",
-        },
-        {
-          id: "15",
-          sector: "CLOSET",
-          title: "CLOSET",
-          desc: "Closet com marcenaria planejada",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/closet-3.jpg",
-        },
-
-        {
-          id: "13",
-          sector: "BANHO-MASTER",
-          title: "BANHEIRO MASTER",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
-          span: "md:col-span-8",
-          aspect: "aspect-[16/10]",
-          src: "img/banho-master-1.jpg",
-        },
-        {
-          id: "14",
-          sector: "BANHO-MASTER",
-          title: "BANHEIRO MASTER",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/banho-master-2.jpg",
-        },
-        {
-          id: "15",
-          sector: "BANHO-MASTER",
-          title: "BANHEIRO MASTER",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/banho-master-3.jpg",
+          src: "img/cozinha-5.jpg",
         },
         {
           id: "13",
-          sector: "BANHO-MASTER",
-          title: "BANHEIRO MASTER",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/banho-master-4.jpg",
+          src: "img/cozinha-6.jpg",
         },
         {
           id: "14",
-          sector: "BANHO-MASTER",
-          title: "BANHEIRO MASTER",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/banho-master-5.jpg",
-        },
-        {
-          id: "15",
-          sector: "BANHO-MASTER",
-          title: "BANHEIRO MASTER",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/banho-master-6.jpg",
+          src: "img/cozinha-7.jpg",
         },
 
+        // 4. JANTAR
+        {
+          id: "15",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jantar-1.jpg",
+        },
         {
           id: "16",
-          sector: "BANHO-SOCIAL",
-          title: "BANHEIRO SOCIAL",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/banho-social-1.jpg",
+          src: "img/jantar-2.jpg",
         },
         {
           id: "17",
-          sector: "BANHO-SOCIAL",
-          title: "BANHEIRO SOCIAL",
-          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/banho-social-2.jpg",
+          src: "img/jantar-3.jpg",
+        },
+        {
+          id: "18",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jantar-4.jpg",
         },
 
+        // 5. CIRCULAÇÃO
         {
           id: "19",
           sector: "CIRCULACAO",
@@ -555,8 +592,29 @@
           src: "img/circulacao-2.jpg",
         },
 
+        // 6. BANHO SOCIAL
         {
           id: "21",
+          sector: "BANHO-SOCIAL",
+          title: "BANHEIRO SOCIAL",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-social-1.jpg",
+        },
+        {
+          id: "22",
+          sector: "BANHO-SOCIAL",
+          title: "BANHEIRO SOCIAL",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-social-2.jpg",
+        },
+
+        // 7. ESCRITÓRIO
+        {
+          id: "23",
           sector: "ESCRITORIO",
           title: "ESCRITÓRIO",
           desc: "Escritório, com possibilidade de se tornar uma suíte integrando-se ao banheiro social",
@@ -564,158 +622,207 @@
           aspect: "aspect-[4/5]",
           src: "img/escritorio-1.jpg",
         },
-
         {
-          id: "22",
+          id: "24",
           sector: "ESCRITORIO",
-          title:
-            "Escritório, com possibilidade de se tornar uma suíte integrando-se ao banheiro social",
-          desc: "Circulação da casa",
+          title: "ESCRITÓRIO",
+          desc: "Escritório, com possibilidade de se tornar uma suíte integrando-se ao banheiro social",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
           src: "img/escritorio-3.jpg",
         },
 
-        {
-          id: "23",
-          sector: "COZINHA",
-          title: "COZINHA",
-          desc: "Cozinha integrada com a sala de estar e varanda",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/cozinha-1.jpg",
-        },
-        {
-          id: "24",
-          sector: "COZINHA",
-          title: "COZINHA",
-          desc: "Cozinha integrada com a sala de estar e varanda",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/cozinha-2.jpg",
-        },
+        // 8. SUÍTE MASTER & VARANDA
         {
           id: "25",
-          sector: "COZINHA",
-          title: "COZINHA",
-          desc: "Cozinha integrada com a sala de estar e varanda",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Ambiente espaçoso com cama king size",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/cozinha-3.jpg",
+          src: "img/quarto-2.jpg",
         },
         {
           id: "26",
-          sector: "COZINHA",
-          title: "COZINHA",
-          desc: "Cozinha integrada com a sala de estar e varanda",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Detalhe do móvel de cabeceira",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/cozinha-4.jpg",
+          src: "img/quarto-1.jpg",
         },
         {
           id: "27",
-          sector: "COZINHA",
-          title: "COZINHA",
-          desc: "Cozinha integrada com a sala de estar e varanda",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Vista da suíte master para o jardim e varanda",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/cozinha-5.jpg",
+          src: "img/quarto-6.jpg",
         },
         {
           id: "28",
-          sector: "COZINHA",
-          title: "COZINHA",
-          desc: "Cozinha integrada com a sala de estar e varanda",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/cozinha-6.jpg",
+          src: "img/varanda-2.jpg",
         },
         {
           id: "29",
-          sector: "COZINHA",
-          title: "COZINHA",
-          desc: "Cozinha integrada com a sala de estar e varanda",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/cozinha-7.jpg",
+          src: "img/varanda-3.jpg",
         },
-
         {
           id: "30",
-          sector: "LIVING",
-          title: "LIVING",
-          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/sala-1.jpg",
+          src: "img/varanda-4.jpg",
         },
         {
           id: "31",
-          sector: "LIVING",
-          title: "LIVING",
-          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/sala-2.jpg",
+          src: "img/varanda-5.jpg",
         },
         {
           id: "32",
-          sector: "LIVING",
-          title: "LIVING",
-          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/sala-3.jpg",
-        },
-        {
-          id: "33",
-          sector: "LIVING",
-          title: "LIVING",
-          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/sala-4.jpg",
+          src: "img/varanda-6.jpg",
         },
 
+        // 9. CLOSET
         {
-          id: "34",
-          sector: "JANTAR",
-          title: "JANTAR",
-          desc: "Espaço para refeições e confraternizações",
+          id: "33",
+          sector: "CLOSET",
+          title: "CLOSET",
+          desc: "Closet com marcenaria planejada",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/jantar-1.jpg",
+          src: "img/closet-1.jpg",
+        },
+        {
+          id: "34",
+          sector: "CLOSET",
+          title: "CLOSET",
+          desc: "Closet com marcenaria planejada",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/closet-2.jpg",
         },
         {
           id: "35",
-          sector: "JANTAR",
-          title: "JANTAR",
-          desc: "Espaço para refeições e confraternizações",
+          sector: "CLOSET",
+          title: "CLOSET",
+          desc: "Closet com marcenaria planejada",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/jantar-2.jpg",
+          src: "img/closet-3.jpg",
         },
+
+        // 10. BANHEIRO MASTER
         {
           id: "36",
-          sector: "JANTAR",
-          title: "JANTAR",
-          desc: "Espaço para refeições e confraternizações",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/jantar-3.jpg",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-8",
+          aspect: "aspect-[16/10]",
+          src: "img/banho-master-1.jpg",
         },
         {
           id: "37",
-          sector: "JANTAR",
-          title: "JANTAR",
-          desc: "Espaço para refeições e confraternizações",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
           span: "md:col-span-4",
           aspect: "aspect-[4/5]",
-          src: "img/jantar-4.jpg",
+          src: "img/banho-master-2.jpg",
         },
-
         {
           id: "38",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-3.jpg",
+        },
+        {
+          id: "39",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-4.jpg",
+        },
+        {
+          id: "40",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-5.jpg",
+        },
+        {
+          id: "41",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-6.jpg",
+        },
+
+        // 11. SERVIÇO
+        {
+          id: "42",
+          sector: "SERVICO",
+          title: "SERVIÇO",
+          desc: "Área de serviço com banheiro",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/servico-1.jpg",
+        },
+        {
+          id: "43",
+          sector: "SERVICO",
+          title: "SERVIÇO",
+          desc: "Área de serviço com banheiro",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/servico-2.jpg",
+        },
+        {
+          id: "44",
+          sector: "SERVICO",
+          title: "SERVIÇO",
+          desc: "Área de serviço com banheiro",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/servico-3.jpg",
+        },
+
+        // 12. EXTERIOR
+        {
+          id: "45",
           sector: "EXTERIOR",
           title: "EXTERIOR",
           desc: "Vista do jardim interno da casa",
@@ -724,7 +831,7 @@
           src: "img/jardim-1.jpg",
         },
         {
-          id: "39",
+          id: "46",
           sector: "EXTERIOR",
           title: "EXTERIOR",
           desc: "Vista do jardim interno da casa",
@@ -732,34 +839,11 @@
           aspect: "aspect-[4/5]",
           src: "img/jardim-2.jpg",
         },
-        {
-          id: "40",
-          sector: "SERVICO",
-          title: "SERVICO",
-          desc: "Área de serviço com banheiro",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/servico-1.jpg",
-        },
-        {
-          id: "41",
-          sector: "SERVICO",
-          title: "SERVICO",
-          desc: "Área de serviço com banheiro",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/servico-2.jpg",
-        },
-        {
-          id: "42",
-          sector: "SERVICO",
-          title: "SERVICO",
-          desc: "Área de serviço com banheiro",
-          span: "md:col-span-4",
-          aspect: "aspect-[4/5]",
-          src: "img/servico-3.jpg",
-        },
       ];
+
+      // Atualiza automaticamente o total exibido no botão TODOS
+      document.querySelector('[data-sector="TODOS"]').textContent =
+        `TODOS [${String(PHOTOS.length).padStart(2, "0")}]`;
 
       let visiblePhotos = [...PHOTOS];
       let activeIndex = 0;
@@ -778,40 +862,37 @@
 
         grid.innerHTML = visiblePhotos
           .map((photo, index) => {
-            // Quando filtrado por um único ambiente, ajusta as proporções para manter o ritmo equilibrado
             const colSpanClass =
               sector === "TODOS" ? photo.span : "md:col-span-4";
             const aspectClass =
               sector === "TODOS" ? photo.aspect : "aspect-[4/5]";
 
             return `
-                        <figure
-                            onclick="openLightbox(${index})"
-                            class="${colSpanClass} bg-concreto flex flex-col justify-between cursor-pointer group"
-                        >
-                            <!-- Barra Superior da Célula: Índice + Rótulo do Ambiente (Sem poluir a foto) -->
-                            <figcaption class="px-3.5 py-2.5 border-b-2 border-preto flex items-center justify-between font-mono text-xs bg-concreto group-hover:bg-preto group-hover:text-concreto transition-colors">
-                                <div class="flex items-center gap-2.5 truncate">
-                                    <span class="font-extrabold text-laranja group-hover:text-laranja">[${photo.id}]</span>
-                                    <span class="font-bold uppercase truncate">${photo.title}</span>
-                                </div>
-                                <span class="ml-3 px-1.5 py-0.5 border border-current text-[10px] font-extrabold shrink-0">
-                                    ${photo.sector}
-                                </span>
-                            </figcaption>
+              <figure
+                onclick="openLightbox(${index})"
+                class="${colSpanClass} bg-concreto flex flex-col justify-between cursor-pointer group"
+              >
+                <figcaption class="px-3.5 py-2.5 border-b-2 border-preto flex items-center justify-between font-mono text-xs bg-concreto group-hover:bg-preto group-hover:text-concreto transition-colors">
+                  <div class="flex items-center gap-2.5 truncate">
+                    <span class="font-extrabold text-laranja group-hover:text-laranja">[${photo.id}]</span>
+                    <span class="font-bold uppercase truncate">${photo.title}</span>
+                  </div>
+                  <span class="ml-3 px-1.5 py-0.5 border border-current text-[10px] font-extrabold shrink-0">
+                    ${photo.sector}
+                  </span>
+                </figcaption>
 
-                            <!-- Moldura da Fotografia Limpa -->
-                            <div class="w-full ${aspectClass} bg-concretoDark overflow-hidden">
-                                <img
-                                    src="${photo.src}"
-                                    onerror="this.src='https://placehold.co/1200x800/E4E4DE/111111?text=CASA+PONTO+%5B${photo.id}%5D'"
-                                    alt="${photo.title} — ${photo.sector}"
-                                    loading="lazy"
-                                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                                >
-                            </div>
-                        </figure>
-                    `;
+                <div class="w-full ${aspectClass} bg-concretoDark overflow-hidden">
+                  <img
+                    src="${photo.src}"
+                    onerror="this.src='https://placehold.co/1200x800/E4E4DE/111111?text=CASA+PONTO+%5B${photo.id}%5D'"
+                    alt="${photo.title} — ${photo.sector}"
+                    loading="lazy"
+                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  >
+                </div>
+              </figure>
+            `;
           })
           .join("");
       }

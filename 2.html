@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CASA PONTO — Residência à Venda</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tipografia Geométrica Pesada & Monoespaçada Técnica -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;600;800&family=Space+Grotesk:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              concreto: "#F2F2EE",
+              concretoDark: "#E4E4DE",
+              preto: "#111111",
+              laranja: "#FF4500",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Space Grotesk", "Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            borderWidth: {
+              3: "3px",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Estética Brutalista Estrita: Cantos retos e zero sombras difusas */
+      * {
+        border-radius: 0px !important;
+        box-shadow: none !important;
+      }
+
+      body {
+        background-color: #f2f2ee;
+        color: #111111;
+        overflow-x: hidden;
+      }
+
+      /* Scrollbar minimalista */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f2f2ee;
+        border-left: 2px solid #111111;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #111111;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ff4500;
+      }
+    </style>
+
+    <!-- SEO Básico -->
+    <title>CASA PONTO — Casa à Venda no Jardim América, Goiânia - GO</title>
+    <meta
+      name="description"
+      content="Casa à venda no Jardim América, Goiânia - GO (Rua C-117). 160 m² de área construída em lote de 458,50 m², arquitetura em concreto aparente. R$ 2.100.000. Contato: (62) 98156-0867."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://casaponto.pages.dev/" />
+
+    <!-- Open Graph / WhatsApp / Facebook / Instagram -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="CASA PONTO" />
+    <meta
+      property="og:title"
+      content="CASA PONTO — Casa à Venda no Jardim América, Goiânia - GO"
+    />
+    <meta
+      property="og:description"
+      content="160 m² construídos em lote de 458,50 m² na Rua C-117, Jardim América, Goiânia - GO. R$ 2.100.000. Agende sua visita: (62) 98156-0867."
+    />
+    <meta property="og:url" content="https://casaponto.pages.dev/" />
+    <meta
+      property="og:image"
+      content="https://casaponto.pages.dev/img/og-cover.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Fachada da CASA PONTO em concreto aparente no Jardim América, Goiânia - GO"
+    />
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="CASA PONTO — Casa à Venda no Jardim América, Goiânia - GO"
+    />
+    <meta
+      name="twitter:description"
+      content="160 m² construídos em lote de 458,50 m² no Jardim América, Goiânia - GO. R$ 2.100.000. Contato: (62) 98156-0867."
+    />
+    <meta
+      name="twitter:image"
+      content="https://casaponto.pages.dev/img/og-cover.jpg"
+    />
+
+    <!-- Dados Estruturados (Schema.org / JSON-LD para Google) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SingleFamilyResidence",
+        "name": "CASA PONTO",
+        "description": "Casa à venda no Jardim América, Goiânia - GO, com 160 m² de área construída em lote de 458,50 m².",
+        "url": "https://casaponto.pages.dev/",
+        "image": "https://casaponto.pages.dev/img/og-cover.jpg",
+        "telephone": "+55-62-98156-0867",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 160,
+          "unitCode": "MTK"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua C-117, 619, Qd. 224, Lt. 02",
+          "addressLocality": "Goiânia",
+          "addressRegion": "GO",
+          "addressCountry": "BR"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "2100000",
+          "priceCurrency": "BRL",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    </script>
+  </head>
+  <body
+    class="font-sans antialiased selection:bg-laranja selection:text-white min-h-screen flex flex-col"
+  >
+    <!-- ==================== 1. CABEÇALHO COMPACTO & BARRA DE FILTROS FIXA ==================== -->
+    <header class="sticky top-0 z-30 bg-concreto border-b-3 border-preto">
+      <!-- Linha Superior: Título Monumental + Metadados Essenciais + Contato Direto -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 border-b-2 border-preto">
+        <!-- Título Principal -->
+        <div
+          class="lg:col-span-5 px-4 sm:px-6 py-4 border-b-2 lg:border-b-0 lg:border-r-3 border-preto flex items-center justify-between"
+        >
+          <h1
+            class="font-display font-black text-3xl sm:text-5xl tracking-tighter uppercase leading-none text-preto"
+          >
+            CASA PONTO<span class="text-laranja">.</span>
+          </h1>
+          <span
+            class="font-mono text-[11px] font-bold border-2 border-preto px-2 py-0.5 uppercase"
+          >
+            À VENDA
+          </span>
+        </div>
+
+        <!-- Linha Única de Dados Essenciais + Botão WhatsApp Brutalista -->
+        <div
+          class="lg:col-span-7 flex flex-col sm:flex-row items-stretch justify-between font-mono text-xs"
+        >
+          <div
+            class="px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-5 gap-y-1 text-preto"
+          >
+            <span
+              ><strong>LOC:</strong>RUA C-117, 619, QD. 224 LT. 02, JARDIM
+              AMÉRICA GOIÂNIA — GO</span
+            >
+            <span class="text-neutral-400">//</span>
+            <span><strong>ÁREA:</strong> 160 M² (LOTE 458,50 M²)</span>
+            <span class="text-neutral-400">//</span>
+            <span><strong>VALOR:</strong> R$ 2.100.000</span>
+            <span class="text-neutral-400">//</span>
+            <span><strong>CONTATO:</strong> 62 98156 0867</span>
+          </div>
+
+          <a
+            href="https://wa.me/5562981560867?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20CASA%20PONTO."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-preto text-concreto hover:bg-laranja hover:text-white transition-colors px-5 py-3.5 sm:py-0 border-t-2 sm:border-t-0 sm:border-l-3 border-preto font-extrabold uppercase flex items-center justify-center gap-2 shrink-0"
+          >
+            <span>CONTATO // WHATSAPP</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Barra de Filtros Setorizados -->
+      <nav
+        aria-label="Filtro de ambientes"
+        class="flex items-center justify-between overflow-x-auto bg-concretoDark"
+      >
+        <div
+          id="filter-bar"
+          class="flex items-stretch font-mono text-xs font-extrabold uppercase whitespace-nowrap"
+        >
+          <button
+            data-sector="TODOS"
+            class="filter-btn active px-4 sm:px-6 py-3 border-r-2 border-preto bg-preto text-concreto transition-colors"
+          >
+            TODOS [42]
+          </button>
+          <button
+            data-sector="FACHADA"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            FACHADA
+          </button>
+          <button
+            data-sector="SUÍTES"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            SUÍTE MASTER
+          </button>
+          <button
+            data-sector="VARANDA"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            VARANDA
+          </button>
+          <button
+            data-sector="CLOSET"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            CLOSET
+          </button>
+          <button
+            data-sector="BANHO-MASTER"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            BANHEIRO MASTER
+          </button>
+          <button
+            data-sector="BANHO-SOCIAL"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            BANHEIRO SOCIAL
+          </button>
+          <button
+            data-sector="CIRCULACAO"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            CIRCULAÇÃO
+          </button>
+          <button
+            data-sector="ESCRITORIO"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            ESCRITÓRIO
+          </button>
+
+          <button
+            data-sector="COZINHA"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            COZINHA
+          </button>
+          <button
+            data-sector="LIVING"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            LIVING
+          </button>
+          <button
+            data-sector="JANTAR"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            JANTAR
+          </button>
+
+          <button
+            data-sector="EXTERIOR"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            EXTERIOR
+          </button>
+          <button
+            data-sector="SERVICO"
+            class="filter-btn px-4 sm:px-6 py-3 border-r-2 border-preto hover:bg-laranja hover:text-white transition-colors"
+          >
+            SERVIÇO
+          </button>
+        </div>
+
+        <!-- Contador Discreto à Direita (Desktop) -->
+        <div
+          id="grid-counter"
+          class="hidden md:block px-6 font-mono text-[11px] font-bold text-neutral-600 uppercase whitespace-nowrap"
+        >
+          EXIBINDO 42 REGISTROS
+        </div>
+      </nav>
+    </header>
+
+    <!-- ==================== 2. GRID FOTOGRÁFICO ASSIMÉTRICO (PRANCHA DE CONTATO) ==================== -->
+    <main class="flex-1 bg-preto border-b-3 border-preto">
+      <!-- O gap-[3px] sobre fundo preto cria linhas estruturais contínuas e precisas -->
+      <div
+        id="photo-grid"
+        class="grid grid-cols-1 md:grid-cols-12 gap-[3px] bg-preto"
+      >
+        <!-- Células fotográficas renderizadas via JavaScript -->
+      </div>
+    </main>
+
+    <!-- ==================== RODAPÉ MINIMALISTA ==================== -->
+    <footer
+      class="bg-concreto px-4 sm:px-6 py-3 font-mono text-[11px] flex flex-wrap justify-between items-center gap-2 text-neutral-700"
+    >
+      <span>CASA PONTO // ARQUITETURA RESIDENCIAL EM CONCRETO APARENTE</span>
+      <span>CLIQUE EM QUALQUER FOTOGRAFIA PARA AMPLIAR [SETAS / ESC]</span>
+    </footer>
+
+    <!-- ==================== 3. LIGHTBOX EM TELA CHEIA ==================== -->
+    <div
+      id="lightbox"
+      class="fixed inset-0 z-50 hidden bg-preto/95 flex flex-col justify-between p-3 sm:p-6"
+      role="dialog"
+      aria-modal="true"
+    >
+      <!-- Barra Superior do Lightbox -->
+      <div
+        class="w-full max-w-6xl mx-auto bg-concreto border-3 border-concreto px-4 py-2.5 flex items-center justify-between font-mono text-xs"
+      >
+        <div class="flex items-center gap-3">
+          <span
+            id="lb-index"
+            class="bg-laranja text-white font-extrabold px-2 py-0.5"
+            >[01/12]</span
+          >
+          <span id="lb-sector" class="font-extrabold uppercase text-preto"
+            >FACHADA</span
+          >
+        </div>
+        <button
+          onclick="closeLightbox()"
+          class="bg-preto text-concreto hover:bg-laranja hover:text-white font-extrabold px-3 py-1 transition-colors uppercase"
+        >
+          FECHAR [ESC]
+        </button>
+      </div>
+
+      <!-- Área Central da Fotografia (Sem cortes excessivos, proporção integral) -->
+      <div
+        class="relative flex-1 w-full max-w-6xl mx-auto my-3 flex items-center justify-center overflow-hidden"
+      >
+        <img
+          id="lb-img"
+          src=""
+          alt=""
+          class="max-h-[75vh] max-w-full object-contain border-2 border-concreto/30"
+        />
+
+        <!-- Controles Laterais -->
+        <button
+          onclick="stepLightbox(-1)"
+          aria-label="Foto anterior"
+          class="absolute left-0 sm:left-2 top-1/2 -translate-y-1/2 bg-concreto text-preto border-3 border-preto hover:bg-laranja hover:text-white font-mono font-black text-base px-3.5 py-3 transition-colors"
+        >
+          ←
+        </button>
+        <button
+          onclick="stepLightbox(1)"
+          aria-label="Próxima foto"
+          class="absolute right-0 sm:right-2 top-1/2 -translate-y-1/2 bg-concreto text-preto border-3 border-preto hover:bg-laranja hover:text-white font-mono font-black text-base px-3.5 py-3 transition-colors"
+        >
+          →
+        </button>
+      </div>
+
+      <!-- Legenda Técnica Minimalista -->
+      <div
+        class="w-full max-w-6xl mx-auto bg-concreto border-3 border-concreto px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 font-mono text-xs"
+      >
+        <div>
+          <span id="lb-title" class="font-extrabold uppercase text-preto"
+            >TÍTULO DO AMBIENTE</span
+          >
+          <span class="hidden sm:inline text-neutral-400 mx-2">//</span>
+          <span id="lb-desc" class="block sm:inline text-neutral-700"
+            >Legenda técnica</span
+          >
+        </div>
+        <div class="text-[11px] font-bold text-neutral-600 uppercase shrink-0">
+          USE ← → PARA NAVEGAR
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LIMPO E MODULAR ==================== -->
+    <script>
+      /**
+       * CATÁLOGO FOTOGRÁFICO DA CASA PONTO
+       * Para usar fotos locais, substitua apenas o campo `src` (ex: './fotos/fachada-01.jpg').
+       * O campo `span` define o ritmo assimétrico de prancha de contato no grid de 12 colunas.
+       */
+      const PHOTOS = [
+        {
+          id: "01",
+          sector: "FACHADA",
+          title: "Fachada frontal da casa",
+          desc: "Concreto aparente ripado moldado in loco",
+          span: "md:col-span-8",
+          aspect: "aspect-[16/10]",
+          src: "img/externa-2.jpg",
+        },
+
+        {
+          id: "02",
+          sector: "FACHADA",
+          title: "JARDIM FRONTAL",
+          desc: "Yasmin Manga Branca",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/externa-1.jpg",
+        },
+        {
+          id: "03",
+          sector: "FACHADA",
+          title: "ENTRADA DA CASA",
+          desc: "Vista da rampa da garagem para a porta de pedestres",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/externa-3.jpg",
+        },
+        {
+          id: "04",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Ambiente espaçoso com cama king size",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/quarto-2.jpg",
+        },
+
+        {
+          id: "06",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Detalhe do móvel de cabeceira",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/quarto-1.jpg",
+        },
+        {
+          id: "07",
+          sector: "SUÍTES",
+          title: "SUÍTE MASTER",
+          desc: "Vista da suíte master para o jardim e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/quarto-6.jpg",
+        },
+        {
+          id: "08",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/varanda-2.jpg",
+        },
+
+        {
+          id: "09",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/varanda-3.jpg",
+        },
+        {
+          id: "10",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/varanda-4.jpg",
+        },
+        {
+          id: "11",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/varanda-5.jpg",
+        },
+        {
+          id: "12",
+          sector: "VARANDA",
+          title: "VARANDA",
+          desc: "Integração da suíte master com o jardim",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/varanda-6.jpg",
+        },
+
+        {
+          id: "13",
+          sector: "CLOSET",
+          title: "CLOSET",
+          desc: "Closet com marcenaria planejada",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/closet-1.jpg",
+        },
+        {
+          id: "14",
+          sector: "CLOSET",
+          title: "CLOSET",
+          desc: "Closet com marcenaria planejada",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/closet-2.jpg",
+        },
+        {
+          id: "15",
+          sector: "CLOSET",
+          title: "CLOSET",
+          desc: "Closet com marcenaria planejada",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/closet-3.jpg",
+        },
+
+        {
+          id: "13",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-8",
+          aspect: "aspect-[16/10]",
+          src: "img/banho-master-1.jpg",
+        },
+        {
+          id: "14",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-2.jpg",
+        },
+        {
+          id: "15",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-3.jpg",
+        },
+        {
+          id: "13",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-4.jpg",
+        },
+        {
+          id: "14",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-5.jpg",
+        },
+        {
+          id: "15",
+          sector: "BANHO-MASTER",
+          title: "BANHEIRO MASTER",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-master-6.jpg",
+        },
+
+        {
+          id: "16",
+          sector: "BANHO-SOCIAL",
+          title: "BANHEIRO SOCIAL",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-social-1.jpg",
+        },
+        {
+          id: "17",
+          sector: "BANHO-SOCIAL",
+          title: "BANHEIRO SOCIAL",
+          desc: "Banheiro revestido em granito, com chuveiro com água aquecida por meio de Aquecedor de passagem à gás",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/banho-social-2.jpg",
+        },
+
+        {
+          id: "19",
+          sector: "CIRCULACAO",
+          title: "CIRCULAÇÃO",
+          desc: "Circulação da casa",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/circulacao-1.jpg",
+        },
+        {
+          id: "20",
+          sector: "CIRCULACAO",
+          title: "CIRCULAÇÃO",
+          desc: "Circulação da casa",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/circulacao-2.jpg",
+        },
+
+        {
+          id: "21",
+          sector: "ESCRITORIO",
+          title: "ESCRITÓRIO",
+          desc: "Escritório, com possibilidade de se tornar uma suíte integrando-se ao banheiro social",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/escritorio-1.jpg",
+        },
+
+        {
+          id: "22",
+          sector: "ESCRITORIO",
+          title:
+            "Escritório, com possibilidade de se tornar uma suíte integrando-se ao banheiro social",
+          desc: "Circulação da casa",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/escritorio-3.jpg",
+        },
+
+        {
+          id: "23",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-1.jpg",
+        },
+        {
+          id: "24",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-2.jpg",
+        },
+        {
+          id: "25",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-3.jpg",
+        },
+        {
+          id: "26",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-4.jpg",
+        },
+        {
+          id: "27",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-5.jpg",
+        },
+        {
+          id: "28",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-6.jpg",
+        },
+        {
+          id: "29",
+          sector: "COZINHA",
+          title: "COZINHA",
+          desc: "Cozinha integrada com a sala de estar e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/cozinha-7.jpg",
+        },
+
+        {
+          id: "30",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/sala-1.jpg",
+        },
+        {
+          id: "31",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/sala-2.jpg",
+        },
+        {
+          id: "32",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/sala-3.jpg",
+        },
+        {
+          id: "33",
+          sector: "LIVING",
+          title: "LIVING",
+          desc: "Sala de estar espaçosa e integrada com a cozinha e varanda",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/sala-4.jpg",
+        },
+
+        {
+          id: "34",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jantar-1.jpg",
+        },
+        {
+          id: "35",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jantar-2.jpg",
+        },
+        {
+          id: "36",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jantar-3.jpg",
+        },
+        {
+          id: "37",
+          sector: "JANTAR",
+          title: "JANTAR",
+          desc: "Espaço para refeições e confraternizações",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jantar-4.jpg",
+        },
+
+        {
+          id: "38",
+          sector: "EXTERIOR",
+          title: "EXTERIOR",
+          desc: "Vista do jardim interno da casa",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jardim-1.jpg",
+        },
+        {
+          id: "39",
+          sector: "EXTERIOR",
+          title: "EXTERIOR",
+          desc: "Vista do jardim interno da casa",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/jardim-2.jpg",
+        },
+        {
+          id: "40",
+          sector: "SERVICO",
+          title: "SERVICO",
+          desc: "Área de serviço com banheiro",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/servico-1.jpg",
+        },
+        {
+          id: "41",
+          sector: "SERVICO",
+          title: "SERVICO",
+          desc: "Área de serviço com banheiro",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/servico-2.jpg",
+        },
+        {
+          id: "42",
+          sector: "SERVICO",
+          title: "SERVICO",
+          desc: "Área de serviço com banheiro",
+          span: "md:col-span-4",
+          aspect: "aspect-[4/5]",
+          src: "img/servico-3.jpg",
+        },
+      ];
+
+      let visiblePhotos = [...PHOTOS];
+      let activeIndex = 0;
+
+      // Renderiza as células da prancha de contato
+      function renderGrid(sector = "TODOS") {
+        const grid = document.getElementById("photo-grid");
+        const counter = document.getElementById("grid-counter");
+
+        visiblePhotos =
+          sector === "TODOS"
+            ? [...PHOTOS]
+            : PHOTOS.filter((photo) => photo.sector === sector);
+
+        counter.textContent = `EXIBINDO ${String(visiblePhotos.length).padStart(2, "0")} REGISTROS`;
+
+        grid.innerHTML = visiblePhotos
+          .map((photo, index) => {
+            // Quando filtrado por um único ambiente, ajusta as proporções para manter o ritmo equilibrado
+            const colSpanClass =
+              sector === "TODOS" ? photo.span : "md:col-span-4";
+            const aspectClass =
+              sector === "TODOS" ? photo.aspect : "aspect-[4/5]";
+
+            return `
+                        <figure
+                            onclick="openLightbox(${index})"
+                            class="${colSpanClass} bg-concreto flex flex-col justify-between cursor-pointer group"
+                        >
+                            <!-- Barra Superior da Célula: Índice + Rótulo do Ambiente (Sem poluir a foto) -->
+                            <figcaption class="px-3.5 py-2.5 border-b-2 border-preto flex items-center justify-between font-mono text-xs bg-concreto group-hover:bg-preto group-hover:text-concreto transition-colors">
+                                <div class="flex items-center gap-2.5 truncate">
+                                    <span class="font-extrabold text-laranja group-hover:text-laranja">[${photo.id}]</span>
+                                    <span class="font-bold uppercase truncate">${photo.title}</span>
+                                </div>
+                                <span class="ml-3 px-1.5 py-0.5 border border-current text-[10px] font-extrabold shrink-0">
+                                    ${photo.sector}
+                                </span>
+                            </figcaption>
+
+                            <!-- Moldura da Fotografia Limpa -->
+                            <div class="w-full ${aspectClass} bg-concretoDark overflow-hidden">
+                                <img
+                                    src="${photo.src}"
+                                    onerror="this.src='https://placehold.co/1200x800/E4E4DE/111111?text=CASA+PONTO+%5B${photo.id}%5D'"
+                                    alt="${photo.title} — ${photo.sector}"
+                                    loading="lazy"
+                                    class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                                >
+                            </div>
+                        </figure>
+                    `;
+          })
+          .join("");
+      }
+
+      // Controle dos botões de filtro
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach((b) => {
+            b.classList.remove("bg-preto", "text-concreto", "active");
+          });
+          btn.classList.add("bg-preto", "text-concreto", "active");
+          renderGrid(btn.dataset.sector);
+        });
+      });
+
+      // Controles do Lightbox
+      function openLightbox(index) {
+        activeIndex = index;
+        updateLightbox();
+        document.getElementById("lightbox").classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        document.getElementById("lightbox").classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      function stepLightbox(direction) {
+        const total = visiblePhotos.length;
+        activeIndex = (activeIndex + direction + total) % total;
+        updateLightbox();
+      }
+
+      function updateLightbox() {
+        const photo = visiblePhotos[activeIndex];
+        document.getElementById("lb-index").textContent =
+          `[${String(activeIndex + 1).padStart(2, "0")}/${String(visiblePhotos.length).padStart(2, "0")}]`;
+        document.getElementById("lb-sector").textContent = photo.sector;
+        document.getElementById("lb-img").src = photo.src;
+        document.getElementById("lb-img").alt = photo.title;
+        document.getElementById("lb-title").textContent =
+          `[${photo.id}] ${photo.title}`;
+        document.getElementById("lb-desc").textContent = photo.desc;
+      }
+
+      // Navegação por teclado (Setas e ESC) e clique fora da imagem
+      document.addEventListener("keydown", (e) => {
+        const lb = document.getElementById("lightbox");
+        if (lb.classList.contains("hidden")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowRight") stepLightbox(1);
+        if (e.key === "ArrowLeft") stepLightbox(-1);
+      });
+
+      document.getElementById("lightbox").addEventListener("click", (e) => {
+        if (e.target.id === "lightbox") closeLightbox();
+      });
+
+      // Inicializa o grid completo
+      renderGrid("TODOS");
+    </script>
+  </body>
+</html>
