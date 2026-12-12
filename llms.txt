@@ -1,0 +1,67 @@
+# CASA PONTO
+
+> Residência térrea à venda no Jardim América, Goiânia - GO (Rua C-117, 619). Arquitetura autoral em concreto aparente ripado moldado in loco, com 160 m² de área construída em lote de 458,50 m². Valor: R$ 2.100.000. Contato direto: +55 62 98156-0867.
+
+## Dados Principais do Imóvel
+
+- **Nome do Imóvel:** CASA PONTO
+- **Tipo:** Casa residencial térrea (SingleFamilyResidence)
+- **Status:** À venda
+- **Valor de Venda:** R$ 2.100.000,00 (BRL)
+- **Área Construída:** 160 m²
+- **Área do Terreno (Lote):** 458,50 m²
+- **Endereço Completo:** Rua C-117, nº 619, Quadra 224, Lote 02, Setor Jardim América, Goiânia — GO, Brasil
+- **URL Oficial:** https://casaponto.pages.dev/
+- **Contato / WhatsApp:** +55 (62) 98156-0867 — https://wa.me/5562981560867
+
+## Programa Arquitetônico e Ambientes
+
+- **Dormitórios:** 1 Suíte Master espaçosa (comporta cama king size) com acesso direto à varanda e ao jardim + 1 Escritório reversível para uma segunda suíte (integrável ao banheiro social).
+- **Banheiros:** 3 banheiros no total (Banheiro Master revestido em granito, Banheiro Social revestido em granito e Banheiro na Área de Serviço).
+- **Áreas Sociais:** Living (sala de estar) amplo e integrado à cozinha e à varanda; sala de jantar dedicada; circulação interna.
+- **Áreas Íntimas e Apoio:** Closet com marcenaria planejada; varanda integrada ao jardim; área de serviço independente com banheiro.
+- **Áreas Externas:** Fachada frontal em concreto aparente ripado moldado in loco; jardim frontal com paisagismo (Jasmim-manga branco); rampa de garagem e acesso independente de pedestres; jardim interno nos fundos.
+
+## Especificações Construtivas e Diferenciais
+
+- **Estrutura e Acabamento:** Concreto aparente ripado moldado in loco.
+- **Revestimentos:** Banheiros master e social revestidos em granito.
+- **Aquecimento de Água:** Chuveiros dos banheiros master e social com água aquecida por aquecedor de passagem a gás.
+- **Marcenaria:** Closet equipado com marcenaria planejada.
+- **Flexibilidade de Planta:** Escritório projetado com possibilidade de conversão em segunda suíte através da integração com o banheiro social.
+
+## Documentação Gráfica e Planta
+
+- [Planta Humanizada da CASA PONTO](https://casaponto.pages.dev/img/planta.png): Planta baixa humanizada com distribuição completa dos ambientes, acessos, áreas sociais, íntimas e jardins.
+
+## Galeria Fotográfica por Ambiente
+
+### Fachada e Acesso
+- [01 — Fachada frontal](https://casaponto.pages.dev/img/externa-2.jpg): Concreto aparente ripado moldado in loco.
+- [02 — Jardim frontal](https://casaponto.pages.dev/img/externa-1.jpg): Paisagismo frontal com Jasmim-manga branco.
+- [03 — Entrada da casa](https://casaponto.pages.dev/img/externa-3.jpg): Vista da rampa da garagem para a porta de acesso de pedestres.
+
+### Living, Cozinha e Jantar
+- [04 — Living (Vista 1)](https://casaponto.pages.dev/img/sala-1.jpg): Sala de estar espaçosa integrada à cozinha e à varanda.
+- [05 — Living (Vista 2)](https://casaponto.pages.dev/img/sala-2.jpg): Integração espacial do estar.
+- [06 — Living (Vista 3)](https://casaponto.pages.dev/img/sala-3.jpg): Iluminação natural e conexão com áreas sociais.
+- [07 — Living (Vista 4)](https://casaponto.pages.dev/img/sala-4.jpg): Perspectiva geral da sala de estar.
+- [08 a 14 — Cozinha](https://casaponto.pages.dev/img/cozinha-1.jpg): Cozinha integrada com a sala de estar e varanda (registros `cozinha-1.jpg` a `cozinha-7.jpg`).
+- [15 a 18 — Sala de Jantar](https://casaponto.pages.dev/img/jantar-1.jpg): Espaço dedicado para refeições e confraternizações (registros `jantar-1.jpg` a `jantar-4.jpg`).
+
+### Circulação, Banho Social e Escritório
+- [19 a 20 — Circulação](https://casaponto.pages.dev/img/circulacao-1.jpg): Galeria de circulação interna da residência (`circulacao-1.jpg`, `circulacao-2.jpg`).
+- [21 a 22 — Banheiro Social](https://casaponto.pages.dev/img/banho-social-1.jpg): Revestido em granito com chuveiro aquecido a gás (`banho-social-1.jpg`, `banho-social-2.jpg`).
+- [23 a 24 — Escritório](https://casaponto.pages.dev/img/escritorio-1.jpg): Ambiente de trabalho reversível para segunda suíte (`escritorio-1.jpg`, `escritorio-3.jpg`).
+
+### Suíte Master, Varanda, Closet e Banheiro Master
+- [25 — Suíte Master](https://casaponto.pages.dev/img/quarto-2.jpg): Dormitório principal espaçoso com cama king size.
+- [26 — Suíte Master (Cabeceira)](https://casaponto.pages.dev/img/quarto-1.jpg): Detalhe do móvel de cabeceira.
+- [27 — Suíte Master (Vista Externa)](https://casaponto.pages.dev/img/quarto-6.jpg): Vista da suíte master para o jardim e a varanda.
+- [28 a 32 — Varanda](https://casaponto.pages.dev/img/varanda-2.jpg): Varanda que integra a suíte master ao jardim (`varanda-2.jpg` a `varanda-6.jpg`).
+- [33 a 35 — Closet](https://casaponto.pages.dev/img/closet-1.jpg): Closet com marcenaria planejada (`closet-1.jpg` a `closet-3.jpg`).
+- [36 a 41 — Banheiro Master](https://casaponto.pages.dev/img/banho-master-1.jpg): Banheiro master revestido em granito com chuveiro aquecido a gás (`banho-master-1.jpg` a `banho-master-6.jpg`).
+
+### Serviço e Exterior
+- [42 a 44 — Área de Serviço](https://casaponto.pages.dev/img/servico-1.jpg): Área de serviço completa com banheiro próprio (`servico-1.jpg` a `servico-3.jpg`).
+- [45 a 46 — Jardim Interno](https://casaponto.pages.dev/img/jardim-1.jpg): Vista do jardim interno da casa (`jardim-1.jpg`, `jardim-2.jpg`).
