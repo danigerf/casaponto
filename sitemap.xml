@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://casaponto.pages.dev/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+
+    <!-- 1. FACHADA -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/externa-2.jpg</image:loc>
+      <image:title>Fachada frontal da CASA PONTO</image:title>
+      <image:caption>Concreto aparente ripado moldado in loco — Jardim América, Goiânia - GO</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/externa-1.jpg</image:loc>
+      <image:title>Jardim Frontal</image:title>
+      <image:caption>Yasmin Manga Branca na entrada da residência</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/externa-3.jpg</image:loc>
+      <image:title>Entrada da Casa</image:title>
+      <image:caption>Vista da rampa da garagem para a porta de pedestres</image:caption>
+    </image:image>
+
+    <!-- 2. LIVING -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/sala-1.jpg</image:loc>
+      <image:title>Living — Vista 01</image:title>
+      <image:caption>Sala de estar espaçosa e integrada com a cozinha e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/sala-2.jpg</image:loc>
+      <image:title>Living — Vista 02</image:title>
+      <image:caption>Sala de estar espaçosa e integrada com a cozinha e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/sala-3.jpg</image:loc>
+      <image:title>Living — Vista 03</image:title>
+      <image:caption>Sala de estar espaçosa e integrada com a cozinha e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/sala-4.jpg</image:loc>
+      <image:title>Living — Vista 04</image:title>
+      <image:caption>Sala de estar espaçosa e integrada com a cozinha e varanda</image:caption>
+    </image:image>
+
+    <!-- 3. COZINHA -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/cozinha-1.jpg</image:loc>
+      <image:title>Cozinha — Vista 01</image:title>
+      <image:caption>Cozinha integrada com a sala de estar e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/cozinha-2.jpg</image:loc>
+      <image:title>Cozinha — Vista 02</image:title>
+      <image:caption>Cozinha integrada com a sala de estar e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/cozinha-3.jpg</image:loc>
+      <image:title>Cozinha — Vista 03</image:title>
+      <image:caption>Cozinha integrada com a sala de estar e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/cozinha-4.jpg</image:loc>
+      <image:title>Cozinha — Vista 04</image:title>
+      <image:caption>Cozinha integrada com a sala de estar e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/cozinha-5.jpg</image:loc>
+      <image:title>Cozinha — Vista 05</image:title>
+      <image:caption>Cozinha integrada com a sala de estar e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/cozinha-6.jpg</image:loc>
+      <image:title>Cozinha — Vista 06</image:title>
+      <image:caption>Cozinha integrada com a sala de estar e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/cozinha-7.jpg</image:loc>
+      <image:title>Cozinha — Vista 07</image:title>
+      <image:caption>Cozinha integrada com a sala de estar e varanda</image:caption>
+    </image:image>
+
+    <!-- 4. JANTAR -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/jantar-1.jpg</image:loc>
+      <image:title>Sala de Jantar — Vista 01</image:title>
+      <image:caption>Espaço para refeições e confraternizações</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/jantar-2.jpg</image:loc>
+      <image:title>Sala de Jantar — Vista 02</image:title>
+      <image:caption>Espaço para refeições e confraternizações</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/jantar-3.jpg</image:loc>
+      <image:title>Sala de Jantar — Vista 03</image:title>
+      <image:caption>Espaço para refeições e confraternizações</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/jantar-4.jpg</image:loc>
+      <image:title>Sala de Jantar — Vista 04</image:title>
+      <image:caption>Espaço para refeições e confraternizações</image:caption>
+    </image:image>
+
+    <!-- 5. CIRCULAÇÃO -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/circulacao-1.jpg</image:loc>
+      <image:title>Circulação — Vista 01</image:title>
+      <image:caption>Circulação interna da residência</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/circulacao-2.jpg</image:loc>
+      <image:title>Circulação — Vista 02</image:title>
+      <image:caption>Circulação interna da residência</image:caption>
+    </image:image>
+
+    <!-- 6. BANHO SOCIAL -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-social-1.jpg</image:loc>
+      <image:title>Banheiro Social — Vista 01</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-social-2.jpg</image:loc>
+      <image:title>Banheiro Social — Vista 02</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+
+    <!-- 7. ESCRITÓRIO -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/escritorio-1.jpg</image:loc>
+      <image:title>Escritório — Vista 01</image:title>
+      <image:caption>Escritório com possibilidade de reversão para suíte integrando-se ao banheiro social</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/escritorio-3.jpg</image:loc>
+      <image:title>Escritório — Vista 02</image:title>
+      <image:caption>Escritório com possibilidade de reversão para suíte integrando-se ao banheiro social</image:caption>
+    </image:image>
+
+    <!-- 8. SUÍTE MASTER & VARANDA -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/quarto-2.jpg</image:loc>
+      <image:title>Suíte Master — Vista 01</image:title>
+      <image:caption>Ambiente espaçoso com cama king size</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/quarto-1.jpg</image:loc>
+      <image:title>Suíte Master — Detalhe Cabeceira</image:title>
+      <image:caption>Detalhe do móvel de cabeceira</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/quarto-6.jpg</image:loc>
+      <image:title>Suíte Master — Vista Jardim</image:title>
+      <image:caption>Vista da suíte master para o jardim e varanda</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/varanda-2.jpg</image:loc>
+      <image:title>Varanda — Vista 01</image:title>
+      <image:caption>Integração da suíte master com o jardim</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/varanda-3.jpg</image:loc>
+      <image:title>Varanda — Vista 02</image:title>
+      <image:caption>Integração da suíte master com o jardim</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/varanda-4.jpg</image:loc>
+      <image:title>Varanda — Vista 03</image:title>
+      <image:caption>Integração da suíte master com o jardim</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/varanda-5.jpg</image:loc>
+      <image:title>Varanda — Vista 04</image:title>
+      <image:caption>Integração da suíte master com o jardim</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/varanda-6.jpg</image:loc>
+      <image:title>Varanda — Vista 05</image:title>
+      <image:caption>Integração da suíte master com o jardim</image:caption>
+    </image:image>
+
+    <!-- 9. CLOSET -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/closet-1.jpg</image:loc>
+      <image:title>Closet — Vista 01</image:title>
+      <image:caption>Closet com marcenaria planejada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/closet-2.jpg</image:loc>
+      <image:title>Closet — Vista 02</image:title>
+      <image:caption>Closet com marcenaria planejada</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/closet-3.jpg</image:loc>
+      <image:caption>Closet com marcenaria planejada</image:caption>
+      <image:title>Closet — Vista 03</image:title>
+    </image:image>
+
+    <!-- 10. BANHEIRO MASTER -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-master-1.jpg</image:loc>
+      <image:title>Banheiro Master — Vista 01</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-master-2.jpg</image:loc>
+      <image:title>Banheiro Master — Vista 02</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-master-3.jpg</image:loc>
+      <image:title>Banheiro Master — Vista 03</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-master-4.jpg</image:loc>
+      <image:title>Banheiro Master — Vista 04</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-master-5.jpg</image:loc>
+      <image:title>Banheiro Master — Vista 05</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/banho-master-6.jpg</image:loc>
+      <image:title>Banheiro Master — Vista 06</image:title>
+      <image:caption>Banheiro revestido em granito com chuveiro aquecido por aquecedor de passagem a gás</image:caption>
+    </image:image>
+
+    <!-- 11. SERVIÇO -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/servico-1.jpg</image:loc>
+      <image:title>Área de Serviço — Vista 01</image:title>
+      <image:caption>Área de serviço com banheiro</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/servico-2.jpg</image:loc>
+      <image:title>Área de Serviço — Vista 02</image:title>
+      <image:caption>Área de serviço com banheiro</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/servico-3.jpg</image:loc>
+      <image:title>Área de Serviço — Vista 03</image:title>
+      <image:caption>Área de serviço com banheiro</image:caption>
+    </image:image>
+
+    <!-- 12. EXTERIOR -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/jardim-1.jpg</image:loc>
+      <image:title>Jardim Interno — Vista 01</image:title>
+      <image:caption>Vista do jardim interno da casa</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/jardim-2.jpg</image:loc>
+      <image:title>Jardim Interno — Vista 02</image:title>
+      <image:caption>Vista do jardim interno da casa</image:caption>
+    </image:image>
+
+    <!-- 13. PROJETO / PLANTA -->
+    <image:image>
+      <image:loc>https://casaponto.pages.dev/img/planta.png</image:loc>
+      <image:title>Planta Humanizada — CASA PONTO</image:title>
+      <image:caption>Planta humanizada da residência (160 m² construídos em lote de 458,50 m²)</image:caption>
+    </image:image>
+  </url>
+</urlset>
