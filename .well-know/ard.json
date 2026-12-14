@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "name": "CASA PONTO",
+  "description": "Casa à venda no Jardim América, Goiânia - GO. 160 m² de área construída em lote de 458,50 m², arquitetura em concreto aparente. Valor: R$ 2.100.000.",
+  "url": "https://casaponto.pages.dev/",
+  "resources": [
+    {
+      "url": "https://casaponto.pages.dev/",
+      "type": "text/html",
+      "role": "primary"
+    },
+    {
+      "url": "https://casaponto.pages.dev/llms.txt",
+      "type": "text/plain",
+      "role": "llm-index"
+    },
+    {
+      "url": "https://casaponto.pages.dev/sitemap.xml",
+      "type": "application/xml",
+      "role": "sitemap"
+    },
+    {
+      "url": "https://casaponto.pages.dev/img/planta.png",
+      "type": "image/png",
+      "role": "floorplan"
+    }
+  ],
+  "contact": {
+    "telephone": "+55-62-98156-0867",
+    "whatsapp": "https://wa.me/5562981560867"
+  }
+}
