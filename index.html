@@ -119,30 +119,83 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SingleFamilyResidence",
-        "name": "CASA PONTO",
-        "description": "Casa à venda no Jardim América, Goiânia - GO, com 160 m² de área construída em lote de 458,50 m².",
-        "url": "https://casaponto.pages.dev/",
-        "image": "https://casaponto.pages.dev/img/og-cover.jpg",
-        "telephone": "+55-62-98156-0867",
-        "floorSize": {
-          "@type": "QuantitativeValue",
-          "value": 160,
-          "unitCode": "MTK"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Rua C-117, 619, Qd. 224, Lt. 02",
-          "addressLocality": "Goiânia",
-          "addressRegion": "GO",
-          "addressCountry": "BR"
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "2100000",
-          "priceCurrency": "BRL",
-          "availability": "https://schema.org/InStock"
-        }
+        "@graph": [
+          {
+            "@type": "RealEstateListing",
+            "@id": "https://casaponto.pages.dev/#listing",
+            "name": "CASA PONTO — Residência à Venda no Jardim América",
+            "url": "https://casaponto.pages.dev/",
+            "datePosted": "2026-12-12",
+            "offers": {
+              "@type": "Offer",
+              "price": "2100000",
+              "priceCurrency": "BRL",
+              "availability": "https://schema.org/InStock",
+              "seller": {
+                "@type": "Person",
+                "telephone": "+55-62-98156-0867"
+              }
+            },
+            "about": { "@id": "https://casaponto.pages.dev/#property" }
+          },
+          {
+            "@type": "SingleFamilyResidence",
+            "@id": "https://casaponto.pages.dev/#property",
+            "name": "CASA PONTO",
+            "description": "Residência térrea em concreto aparente ripado moldado in loco no Jardim América, Goiânia - GO. 160 m² de área construída em lote de 458,50 m². Composta por living integrado à cozinha e varanda, sala de jantar, 1 suíte master com closet e varanda privativa, escritório reversível para segunda suíte, banheiro social, área de serviço com banheiro e jardim interno.",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": 160,
+              "unitCode": "MTK"
+            },
+            "lotSize": {
+              "@type": "QuantitativeValue",
+              "value": 458.5,
+              "unitCode": "MTK"
+            },
+            "numberOfBedrooms": 1,
+            "numberOfBathroomsTotal": 3,
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Concreto aparente ripado moldado in loco",
+                "value": true
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Aquecedor de passagem a gás nos chuveiros",
+                "value": true
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Closet com marcenaria planejada",
+                "value": true
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Escritório reversível para suíte",
+                "value": true
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Cozinha integrada ao living e varanda",
+                "value": true
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Planta humanizada disponível",
+                "value": "https://casaponto.pages.dev/img/planta.png"
+              }
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Rua C-117, 619, Qd. 224, Lt. 02",
+              "addressLocality": "Goiânia",
+              "addressRegion": "GO",
+              "addressCountry": "BR"
+            }
+          }
+        ]
       }
     </script>
   </head>
